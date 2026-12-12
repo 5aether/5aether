@@ -1,10 +1,10 @@
 <p align="center">
   <strong>─── 🖥️ System Configuration ───</strong><br><br>
   <b>OS:</b> <code>NixOS Unstable</code><br>
-  <b>Kernel:</b> <code>CachyOS x86-64-v3</code><br>
-  <b>DE:</b> <code>Niri + Noctalia</code><br>
-  <b>Shell:</b> <code>Bash</code><br>
-  <b>Editor:</b> <code>Neovim & Zed Editor</code>
+  <b>Kernel:</b> <code>CachyOS-EAC</code><br>
+  <b>DE:</b> <code>Hyprland + Noctalia</code><br>
+  <b>Shell:</b> <code>Zsh</code><br>
+  <b>Editor:</b> <code>Neovim</code>
 </p>
 
 <br>
