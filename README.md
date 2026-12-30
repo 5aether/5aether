@@ -1,8 +1,8 @@
 <p align="center">
   <strong>─── 🖥️ System Configuration ───</strong><br><br>
-  <b>OS:</b> <code>NixOS Unstable</code><br>
-  <b>Kernel:</b> <code>CachyOS-EAC</code><br>
-  <b>DE:</b> <code>Hyprland + Noctalia</code><br>
+  <b>OS:</b> <code><a href="https://github.com/5aether/alyss">Alyss</a></code><br>
+  <b>Kernel:</b> <code><a href="https://opengamingcollective.org/">OGC</a> (<a href="https://universal-blue.org/">uBlue Signed</a>)</code><br>
+  <b>DE:</b> <code><a href="https://niri-wm.github.io/niri/">Niri</a> + <a href="https://mandara.sh/">Mandara</a></code><br>
   <b>Shell:</b> <code>Zsh</code><br>
   <b>Editor:</b> <code>Neovim</code>
 </p>
